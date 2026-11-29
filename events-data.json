@@ -1,21 +1,5 @@
 [
   {
-    "title": "Disney’s Frozen: The Broadway Musical",
-    "url": "https://lostcoastoutpost.com/lowdown/events/disneys-frozen-the-broadway-musical-live-at-fernda/",
-    "location": "Ferndale Repertory Theatre",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "2 p.m.",
-    "startDateIso": "2026-11-28T16:38:15.205754"
-  },
-  {
-    "title": "Beats Antique",
-    "url": "https://lostcoastoutpost.com/lowdown/events/beats-antique/",
-    "location": "Eureka Theater",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "7 p.m.",
-    "startDateIso": "2026-11-28T16:38:15.205754"
-  },
-  {
     "title": "Arcata Farmers' Market",
     "url": "https://www.arcatafarmersmarket.com/",
     "location": "Arcata Plaza",
@@ -24,12 +8,20 @@
     "startDateIso": "2026-11-29T00:00:00+00:00"
   },
   {
+    "title": "Disney’s Frozen: The Broadway Musical",
+    "url": "https://lostcoastoutpost.com/lowdown/events/disneys-frozen-the-broadway-musical-live-at-fernda/",
+    "location": "Ferndale Repertory Theatre",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "2 p.m.",
+    "startDateIso": "2026-11-29T16:43:50.669276"
+  },
+  {
     "title": "Strange Meeting",
     "url": "https://lostcoastoutpost.com/lowdown/events/strange-meeting-5/",
     "location": "The Basement",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-01T16:38:15.205754"
+    "startDateIso": "2026-12-01T16:43:50.669276"
   },
   {
     "title": "Dick Taylor Chocolate Factory Annual Christmas Tree Lighting",
@@ -37,7 +29,7 @@
     "location": "Dick Taylor Chocolate Factory",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "6-8 p.m.",
-    "startDateIso": "2026-12-02T16:38:15.205754"
+    "startDateIso": "2026-12-02T16:43:50.669276"
   },
   {
     "title": "Eureka Friday Night Market",
@@ -49,11 +41,19 @@
   },
   {
     "title": "Arts! Alive",
+    "url": "https://www.eurekamainstreet.org/events/",
+    "location": "Downtown Eureka",
+    "source": "Recurring local listing",
+    "detail_time": "First Saturday of each month",
+    "startDateIso": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "title": "Arts! Alive",
     "url": "https://lostcoastoutpost.com/lowdown/events/arts-alive-7/",
     "location": "Eureka",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "6-9 p.m.",
-    "startDateIso": "2026-12-05T00:00:00"
+    "startDateIso": "2026-12-05T16:43:50.669276"
   },
   {
     "title": "The Brothers Comatose",
@@ -61,15 +61,7 @@
     "location": "Arcata Theatre Lounge",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-05T00:00:00"
-  },
-  {
-    "title": "Arts! Alive",
-    "url": "https://www.eurekamainstreet.org/events/",
-    "location": "Downtown Eureka",
-    "source": "Recurring local listing",
-    "detail_time": "First Saturday of each month",
-    "startDateIso": "2026-12-05T00:00:00+00:00"
+    "startDateIso": "2026-12-05T16:43:50.669276"
   },
   {
     "title": "Arcata Season of Wonder and Light Celebration",
