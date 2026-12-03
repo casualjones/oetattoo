@@ -1,35 +1,11 @@
 [
   {
-    "title": "Strange Meeting",
-    "url": "https://lostcoastoutpost.com/lowdown/events/strange-meeting-5/",
-    "location": "The Basement",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-02T05:24:37.133451"
-  },
-  {
-    "title": "Sci-Fi Night: Star Trek Generations (1994)",
-    "url": "https://lostcoastoutpost.com/lowdown/events/sci-fi-night-star-trek-generations-1994/",
-    "location": "Arcata Theatre Lounge",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "6-9 p.m.",
-    "startDateIso": "2026-12-03T05:24:37.133451"
-  },
-  {
-    "title": "Dick Taylor Chocolate Factory Annual Christmas Tree Lighting",
-    "url": "https://lostcoastoutpost.com/lowdown/events/dick-taylor-chocolate-factory-fourth-annual-christ/",
-    "location": "Dick Taylor Chocolate Factory",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "6-8 p.m.",
-    "startDateIso": "2026-12-03T05:24:37.133451"
-  },
-  {
     "title": "The Alley Cats",
     "url": "https://lostcoastoutpost.com/lowdown/events/the-alley-cats-jazz-ensemble/",
     "location": "The Basement",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "8-11 p.m.",
-    "startDateIso": "2026-12-03T05:24:37.133451"
+    "startDateIso": "2026-12-03T09:49:54.385944"
   },
   {
     "title": "Eureka Friday Night Market",
@@ -45,7 +21,7 @@
     "location": "Ferndale Repertory Theatre",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7:30 p.m.",
-    "startDateIso": "2026-12-04T05:24:37.133451"
+    "startDateIso": "2026-12-04T09:49:54.385944"
   },
   {
     "title": "WHOMP: Soohan, Kings Milk, Masta Shredda, Reflectic",
@@ -53,7 +29,16 @@
     "location": "Humboldt Brews",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "8 p.m.-2 a.m.",
-    "startDateIso": "2026-12-04T05:24:37.133451"
+    "startDateIso": "2026-12-04T09:49:54.385944"
+  },
+  {
+    "title": "Arcata High Artisan Fair",
+    "url": "https://community.northcoastjournal.com/event/arcata-high-artisan-fair-35012026",
+    "location": "Arcata High School",
+    "source": "North Coast Journal",
+    "detail_time": "Fri., Dec. 4, 5-7:30 p.m.",
+    "startDate": "2026-12-04T17:00:00-08:00",
+    "startDateIso": "2026-12-04T17:00:00-08:00"
   },
   {
     "title": "Arts! Alive",
@@ -69,7 +54,7 @@
     "location": "Eureka",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "6-9 p.m.",
-    "startDateIso": "2026-12-05T05:24:37.133451"
+    "startDateIso": "2026-12-05T09:49:54.385944"
   },
   {
     "title": "The Brothers Comatose",
@@ -77,7 +62,7 @@
     "location": "Arcata Theatre Lounge",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-05T05:24:37.133451"
+    "startDateIso": "2026-12-05T09:49:54.385944"
   },
   {
     "title": "Piet Dalmolen Band Record Release Party",
@@ -85,7 +70,7 @@
     "location": "The Basement",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "9 p.m.-midnight",
-    "startDateIso": "2026-12-05T05:24:37.133451"
+    "startDateIso": "2026-12-05T09:49:54.385944"
   },
   {
     "title": "Arcata Farmers' Market",
@@ -94,6 +79,14 @@
     "source": "Recurring local listing",
     "detail_time": "Saturday mornings",
     "startDateIso": "2026-12-06T00:00:00+00:00"
+  },
+  {
+    "title": "Strange Meeting",
+    "url": "https://lostcoastoutpost.com/lowdown/events/strange-meeting-5/",
+    "location": "The Basement",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "7 p.m.",
+    "startDateIso": "2026-12-08T09:49:54.385944"
   },
   {
     "title": "Arcata Season of Wonder and Light Celebration",
