@@ -1,13 +1,5 @@
 [
   {
-    "title": "The Alley Cats",
-    "url": "https://lostcoastoutpost.com/lowdown/events/the-alley-cats-jazz-ensemble/",
-    "location": "The Basement",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "8-11 p.m.",
-    "startDateIso": "2026-12-03T09:49:54.385944"
-  },
-  {
     "title": "Eureka Friday Night Market",
     "url": "https://lostcoastoutpost.com/lowdown/events/eureka-friday-night-market-16/",
     "location": "Old Town Eureka",
@@ -16,12 +8,44 @@
     "startDateIso": "2026-12-04T00:00:00+00:00"
   },
   {
+    "title": "Humboldt Artisans Crafts & Music Festival",
+    "url": "https://lostcoastoutpost.com/lowdown/events/humboldt-artisans-crafts-music-festival-6/",
+    "location": "Redwood Acres Fairgrounds",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "4-9 p.m.",
+    "startDateIso": "2026-12-04T16:39:33.364222"
+  },
+  {
+    "title": "McKinleyville Winter Wonderland Celebration",
+    "url": "https://lostcoastoutpost.com/lowdown/events/santa-claus-is-coming-to-mckinleyville-for-a-magic/",
+    "location": "McKinleyville Shopping Center",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "4:30-7:30 p.m.",
+    "startDateIso": "2026-12-04T16:39:33.364222"
+  },
+  {
+    "title": "Fang, Skin & Bonez, Dont Care, In-Dexterity",
+    "url": "https://lostcoastoutpost.com/lowdown/events/fang-skin-bonez-dont-care-in-dexterity/",
+    "location": "The Siren’s Song Tavern",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "7 p.m.",
+    "startDateIso": "2026-12-04T16:39:33.364222"
+  },
+  {
     "title": "Disney’s Frozen: The Broadway Musical",
     "url": "https://lostcoastoutpost.com/lowdown/events/disneys-frozen-the-broadway-musical-live-at-fernda/",
     "location": "Ferndale Repertory Theatre",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7:30 p.m.",
-    "startDateIso": "2026-12-04T09:49:54.385944"
+    "startDateIso": "2026-12-04T16:39:33.364222"
+  },
+  {
+    "title": "A Season of Light Holiday Concert",
+    "url": "https://lostcoastoutpost.com/lowdown/events/a-season-of-light-holiday-concert/",
+    "location": "Arkley Center For The Performing Arts",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "7:30-9:30 p.m.",
+    "startDateIso": "2026-12-04T16:39:33.364222"
   },
   {
     "title": "WHOMP: Soohan, Kings Milk, Masta Shredda, Reflectic",
@@ -29,7 +53,23 @@
     "location": "Humboldt Brews",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "8 p.m.-2 a.m.",
-    "startDateIso": "2026-12-04T09:49:54.385944"
+    "startDateIso": "2026-12-04T16:39:33.364222"
+  },
+  {
+    "title": "Jazz Combos",
+    "url": "https://lostcoastoutpost.com/lowdown/events/jazz-combos/",
+    "location": "Fulkerson Recital Hall",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "8 p.m.",
+    "startDateIso": "2026-12-04T16:39:33.364222"
+  },
+  {
+    "title": "HoliGay Extravaganza!",
+    "url": "https://lostcoastoutpost.com/lowdown/events/holigay-extravaganza-2/",
+    "location": "The Basement",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "8:30 p.m.-12:30 a.m.",
+    "startDateIso": "2026-12-04T16:39:33.364222"
   },
   {
     "title": "Arcata High Artisan Fair",
@@ -54,7 +94,7 @@
     "location": "Eureka",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "6-9 p.m.",
-    "startDateIso": "2026-12-05T09:49:54.385944"
+    "startDateIso": "2026-12-05T16:39:33.364222"
   },
   {
     "title": "The Brothers Comatose",
@@ -62,7 +102,23 @@
     "location": "Arcata Theatre Lounge",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-05T09:49:54.385944"
+    "startDateIso": "2026-12-05T16:39:33.364222"
+  },
+  {
+    "title": "Krampusnacht Party",
+    "url": "https://lostcoastoutpost.com/lowdown/events/krampusnacht-party/",
+    "location": "Richards’ Goat Tavern",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "8 p.m.",
+    "startDateIso": "2026-12-05T16:39:33.364222"
+  },
+  {
+    "title": "Fuego: La Xótica X-Más – Global Dance Party & Community Fundraiser",
+    "url": "https://lostcoastoutpost.com/lowdown/events/fuego-la-xotica-x-mas-global-dance-party-community/",
+    "location": "Eureka Theater",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "8 p.m.-2 a.m.",
+    "startDateIso": "2026-12-05T16:39:33.364222"
   },
   {
     "title": "Piet Dalmolen Band Record Release Party",
@@ -70,7 +126,7 @@
     "location": "The Basement",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "9 p.m.-midnight",
-    "startDateIso": "2026-12-05T09:49:54.385944"
+    "startDateIso": "2026-12-05T16:39:33.364222"
   },
   {
     "title": "Arcata Farmers' Market",
@@ -86,7 +142,7 @@
     "location": "The Basement",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-08T09:49:54.385944"
+    "startDateIso": "2026-12-08T16:39:33.364222"
   },
   {
     "title": "Arcata Season of Wonder and Light Celebration",
