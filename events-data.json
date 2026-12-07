@@ -1,51 +1,11 @@
 [
   {
-    "title": "Arcata Farmers' Market",
-    "url": "https://www.arcatafarmersmarket.com/",
-    "location": "Arcata Plaza",
-    "source": "Recurring local listing",
-    "detail_time": "Saturday mornings",
-    "startDateIso": "2026-12-06T00:00:00+00:00"
-  },
-  {
-    "title": "Humboldt Artisans Crafts & Music Festival",
-    "url": "https://lostcoastoutpost.com/lowdown/events/humboldt-artisans-crafts-music-festival-6/",
-    "location": "Redwood Acres Fairgrounds",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "10 a.m.-5 p.m.",
-    "startDateIso": "2026-12-06T16:49:14.498928"
-  },
-  {
-    "title": "Annual UBNC Toy Run",
-    "url": "https://lostcoastoutpost.com/lowdown/events/50th-annual-ubnc-toy-run/",
-    "location": "Arcata Plaza",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "noon",
-    "startDateIso": "2026-12-06T16:49:14.498928"
-  },
-  {
-    "title": "NCRT’s She Loves Me",
-    "url": "https://lostcoastoutpost.com/lowdown/events/ncrts-she-loves-me/",
-    "location": "NCRT",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "2-4:45 p.m.",
-    "startDateIso": "2026-12-06T16:49:14.498928"
-  },
-  {
-    "title": "Disney’s Frozen: The Broadway Musical",
-    "url": "https://lostcoastoutpost.com/lowdown/events/disneys-frozen-the-broadway-musical-live-at-fernda/",
-    "location": "Ferndale Repertory Theatre",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "2 p.m.",
-    "startDateIso": "2026-12-06T16:49:14.498928"
-  },
-  {
     "title": "Food For People/KHUM Food Drive",
     "url": "https://lostcoastoutpost.com/lowdown/events/food-for-peoplekhum-food-drive/",
     "location": "KHUM Radio 104.3/104.7",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "2-6 p.m.",
-    "startDateIso": "2026-12-07T16:49:14.498928"
+    "startDateIso": "2026-12-07T21:25:31.150866"
   },
   {
     "title": "Strange Meeting",
@@ -53,7 +13,7 @@
     "location": "The Basement",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-08T16:49:14.498928"
+    "startDateIso": "2026-12-08T21:25:31.150866"
   },
   {
     "title": "Sci-Fi Night: The Thing (1982)",
@@ -61,7 +21,15 @@
     "location": "Arcata Theatre Lounge",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "6-9 p.m.",
-    "startDateIso": "2026-12-09T16:49:14.498928"
+    "startDateIso": "2026-12-09T21:25:31.150866"
+  },
+  {
+    "title": "NCRT’s She Loves Me",
+    "url": "https://lostcoastoutpost.com/lowdown/events/ncrts-she-loves-me/",
+    "location": "NCRT",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "8-10:45 p.m.",
+    "startDateIso": "2026-12-10T21:25:31.150866"
   },
   {
     "title": "Eureka Friday Night Market",
@@ -77,7 +45,15 @@
     "location": "Arcata Plaza",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "5-7 p.m.",
-    "startDateIso": "2026-12-11T16:49:14.498928"
+    "startDateIso": "2026-12-11T21:25:31.150866"
+  },
+  {
+    "title": "Disney’s Frozen: The Broadway Musical",
+    "url": "https://lostcoastoutpost.com/lowdown/events/disneys-frozen-the-broadway-musical-live-at-fernda/",
+    "location": "Ferndale Repertory Theatre",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "7:30 p.m.",
+    "startDateIso": "2026-12-11T21:25:31.150866"
   },
   {
     "title": "Annual Arcata Holiday Craft Market",
@@ -85,7 +61,7 @@
     "location": "Arcata Community Center",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "10 a.m.-5 p.m.",
-    "startDateIso": "2026-12-12T16:49:14.498928"
+    "startDateIso": "2026-12-12T21:25:31.150866"
   },
   {
     "title": "Annual Trucker’s Christmas Parade",
@@ -93,7 +69,15 @@
     "location": "Eureka",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "6 p.m.",
-    "startDateIso": "2026-12-12T16:49:14.498928"
+    "startDateIso": "2026-12-12T21:25:31.150866"
+  },
+  {
+    "title": "Arcata Farmers' Market",
+    "url": "https://www.arcatafarmersmarket.com/",
+    "location": "Arcata Plaza",
+    "source": "Recurring local listing",
+    "detail_time": "Saturday mornings",
+    "startDateIso": "2026-12-13T00:00:00+00:00"
   },
   {
     "title": "Annual Lighted Tractor Parade",
