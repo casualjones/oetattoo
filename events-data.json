@@ -5,15 +5,7 @@
     "location": "KHUM Radio 104.3/104.7",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "2-6 p.m.",
-    "startDateIso": "2026-12-08T20:01:19.535895"
-  },
-  {
-    "title": "Strange Meeting",
-    "url": "https://lostcoastoutpost.com/lowdown/events/strange-meeting-5/",
-    "location": "The Basement",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-08T20:01:19.535895"
+    "startDateIso": "2026-12-09T23:05:57.789223"
   },
   {
     "title": "Sci-Fi Night: The Thing (1982)",
@@ -21,7 +13,7 @@
     "location": "Arcata Theatre Lounge",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "6-9 p.m.",
-    "startDateIso": "2026-12-09T20:01:19.535895"
+    "startDateIso": "2026-12-09T23:05:57.789223"
   },
   {
     "title": "Mermaids, Mermaids, Mermaids! An Underwater, Anti-capitalist Holiday Adventure",
@@ -29,23 +21,7 @@
     "location": "Arcata Playhouse",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-10T20:01:19.535895"
-  },
-  {
-    "title": "Sam Miller",
-    "url": "https://lostcoastoutpost.com/lowdown/events/famous-comedian-sam-miller-headlines-the-club/",
-    "location": "Savage Henry Comedy Club",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "8 p.m.",
-    "startDateIso": "2026-12-10T20:01:19.535895"
-  },
-  {
-    "title": "The Saul Smith Stewart Quintet",
-    "url": "https://lostcoastoutpost.com/lowdown/events/the-saul-smith-stewart-quintet-with-special-guests/",
-    "location": "The Basement",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "8-11 p.m.",
-    "startDateIso": "2026-12-10T20:01:19.535895"
+    "startDateIso": "2026-12-10T23:05:57.789223"
   },
   {
     "title": "NCRT’s She Loves Me",
@@ -53,7 +29,23 @@
     "location": "NCRT",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "8-10:45 p.m.",
-    "startDateIso": "2026-12-10T20:01:19.535895"
+    "startDateIso": "2026-12-10T23:05:57.789223"
+  },
+  {
+    "title": "The Saul Smith Stewart Quintet",
+    "url": "https://lostcoastoutpost.com/lowdown/events/the-saul-smith-stewart-quintet-with-special-guests/",
+    "location": "The Basement",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "8-11 p.m.",
+    "startDateIso": "2026-12-10T23:05:57.789223"
+  },
+  {
+    "title": "Sam Miller",
+    "url": "https://lostcoastoutpost.com/lowdown/events/famous-comedian-sam-miller-headlines-the-club/",
+    "location": "Savage Henry Comedy Club",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "8 p.m.",
+    "startDateIso": "2026-12-10T23:05:57.789223"
   },
   {
     "title": "Eureka Friday Night Market",
@@ -69,7 +61,7 @@
     "location": "North Coast Co-Op in Eureka",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "10 a.m.-2 p.m.",
-    "startDateIso": "2026-12-11T20:01:19.535895"
+    "startDateIso": "2026-12-11T23:05:57.789223"
   },
   {
     "title": "Arcata Season of Wonder and Light Celebration",
@@ -77,7 +69,7 @@
     "location": "Arcata Plaza",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "5-7 p.m.",
-    "startDateIso": "2026-12-11T20:01:19.535895"
+    "startDateIso": "2026-12-11T23:05:57.789223"
   },
   {
     "title": "2026 Al Gray Lighted Parade",
@@ -85,15 +77,7 @@
     "location": "Fortuna",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "6 p.m.",
-    "startDateIso": "2026-12-11T20:01:19.535895"
-  },
-  {
-    "title": "Disney’s Frozen: The Broadway Musical",
-    "url": "https://lostcoastoutpost.com/lowdown/events/disneys-frozen-the-broadway-musical-live-at-fernda/",
-    "location": "Ferndale Repertory Theatre",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "7:30 p.m.",
-    "startDateIso": "2026-12-11T20:01:19.535895"
+    "startDateIso": "2026-12-11T23:05:57.789223"
   },
   {
     "title": "University Singers and Humboldt Chorale",
@@ -101,7 +85,15 @@
     "location": "Fulkerson Recital Hall",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7:30 p.m.",
-    "startDateIso": "2026-12-11T20:01:19.535895"
+    "startDateIso": "2026-12-11T23:05:57.789223"
+  },
+  {
+    "title": "Disney’s Frozen: The Broadway Musical",
+    "url": "https://lostcoastoutpost.com/lowdown/events/disneys-frozen-the-broadway-musical-live-at-fernda/",
+    "location": "Ferndale Repertory Theatre",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "7:30 p.m.",
+    "startDateIso": "2026-12-11T23:05:57.789223"
   },
   {
     "title": "Comedian Jeremiah Coughlan",
@@ -109,7 +101,7 @@
     "location": "Savage Henry Comedy Club",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "8 p.m.",
-    "startDateIso": "2026-12-11T20:01:19.535895"
+    "startDateIso": "2026-12-11T23:05:57.789223"
   },
   {
     "title": "Annual Arcata Holiday Craft Market",
@@ -117,7 +109,7 @@
     "location": "Arcata Community Center",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "10 a.m.-5 p.m.",
-    "startDateIso": "2026-12-12T20:01:19.535895"
+    "startDateIso": "2026-12-12T23:05:57.789223"
   },
   {
     "title": "Annual Trucker’s Christmas Parade",
@@ -125,7 +117,7 @@
     "location": "Eureka",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "6 p.m.",
-    "startDateIso": "2026-12-12T20:01:19.535895"
+    "startDateIso": "2026-12-12T23:05:57.789223"
   },
   {
     "title": "Nighttime, Bleater",
@@ -133,7 +125,7 @@
     "location": "The Miniplex at Richards’ Goat Tavern",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "9 p.m.",
-    "startDateIso": "2026-12-12T20:01:19.535895"
+    "startDateIso": "2026-12-12T23:05:57.789223"
   },
   {
     "title": "Arcata Farmers' Market",
@@ -149,7 +141,15 @@
     "location": "Gist Hall, HSU",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7:30 p.m.",
-    "startDateIso": "2026-12-13T20:01:19.535895"
+    "startDateIso": "2026-12-13T23:05:57.789223"
+  },
+  {
+    "title": "Strange Meeting",
+    "url": "https://lostcoastoutpost.com/lowdown/events/strange-meeting-5/",
+    "location": "The Basement",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "7 p.m.",
+    "startDateIso": "2026-12-15T23:05:57.789223"
   },
   {
     "title": "Annual Lighted Tractor Parade",
