@@ -1,51 +1,36 @@
 [
   {
-    "title": "KSLG’s 20th Warm and Fuzzy Clothing Drive for Betty Chinn",
-    "url": "https://lostcoastoutpost.com/lowdown/events/kslgs-20th-warm-and-fuzzy-clothing-drive-for-betty/",
-    "location": "North Coast Co-Op in Eureka",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "10 a.m.-2 p.m.",
-    "startDateIso": "2026-12-12T01:10:17.340292"
+    "title": "There's no business like show business! A drag and burlesque show!",
+    "url": "https://www.eventbrite.com/e/theres-no-business-like-show-business-a-drag-and-burlesque-show-tickets-2004868632048",
+    "location": "EXIT theater, 860 G ST, Arcata, CA",
+    "source": "Eventbrite",
+    "startDate": "2026-12-12",
+    "detail_time": "",
+    "startDateIso": "2026-12-12T00:00:00"
   },
   {
-    "title": "Food For People/KHUM Food Drive",
-    "url": "https://lostcoastoutpost.com/lowdown/events/food-for-peoplekhum-food-drive/",
-    "location": "KHUM Radio 104.3/104.7",
+    "title": "Annual Arcata Holiday Craft Market",
+    "url": "https://lostcoastoutpost.com/lowdown/events/annual-arcata-holiday-craft-market-2/",
+    "location": "Arcata Community Center",
     "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "2-6 p.m.",
-    "startDateIso": "2026-12-12T01:10:17.340292"
-  },
-  {
-    "title": "Arcata Season of Wonder and Light Celebration",
-    "url": "https://lostcoastoutpost.com/lowdown/events/arcata-chamber-season-of-wonder-and-light-celebrat/",
-    "location": "Arcata Plaza",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "5-7 p.m.",
-    "startDateIso": "2026-12-12T01:10:17.340292"
-  },
-  {
-    "title": "2026 Al Gray Lighted Parade",
-    "url": "https://lostcoastoutpost.com/lowdown/events/fortunas-2026-al-gray-lighted-parade/",
-    "location": "Fortuna",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "6 p.m.",
-    "startDateIso": "2026-12-12T01:10:17.340292"
-  },
-  {
-    "title": "University Singers and Humboldt Chorale",
-    "url": "https://lostcoastoutpost.com/lowdown/events/university-singers-and-humboldt-chorale-2/",
-    "location": "Fulkerson Recital Hall",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "7:30 p.m.",
-    "startDateIso": "2026-12-12T01:10:17.340292"
+    "detail_time": "10 a.m.-5 p.m.",
+    "startDateIso": "2026-12-12T23:43:30.799737"
   },
   {
     "title": "Disney’s Frozen: The Broadway Musical",
     "url": "https://lostcoastoutpost.com/lowdown/events/disneys-frozen-the-broadway-musical-live-at-fernda/",
     "location": "Ferndale Repertory Theatre",
     "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "7:30 p.m.",
-    "startDateIso": "2026-12-12T01:10:17.340292"
+    "detail_time": "2 p.m.",
+    "startDateIso": "2026-12-12T23:43:30.799737"
+  },
+  {
+    "title": "Annual Trucker’s Christmas Parade",
+    "url": "https://lostcoastoutpost.com/lowdown/events/36th-annual-truckers-christmas-parade/",
+    "location": "Eureka",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "6 p.m.",
+    "startDateIso": "2026-12-12T23:43:30.799737"
   },
   {
     "title": "NCRT’s She Loves Me",
@@ -53,7 +38,7 @@
     "location": "NCRT",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "8-10:45 p.m.",
-    "startDateIso": "2026-12-12T01:10:17.340292"
+    "startDateIso": "2026-12-12T23:43:30.799737"
   },
   {
     "title": "Comedian Jeremiah Coughlan",
@@ -61,7 +46,15 @@
     "location": "Savage Henry Comedy Club",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "8 p.m.",
-    "startDateIso": "2026-12-12T01:10:17.340292"
+    "startDateIso": "2026-12-12T23:43:30.799737"
+  },
+  {
+    "title": "Nighttime, Bleater",
+    "url": "https://lostcoastoutpost.com/lowdown/events/nighttime-ny-bleater/",
+    "location": "The Miniplex at Richards’ Goat Tavern",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "9 p.m.",
+    "startDateIso": "2026-12-12T23:43:30.799737"
   },
   {
     "title": "Arcata Farmers' Market",
@@ -72,36 +65,20 @@
     "startDateIso": "2026-12-13T00:00:00+00:00"
   },
   {
-    "title": "Annual Arcata Holiday Craft Market",
-    "url": "https://lostcoastoutpost.com/lowdown/events/annual-arcata-holiday-craft-market-2/",
-    "location": "Arcata Community Center",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "10 a.m.-5 p.m.",
-    "startDateIso": "2026-12-13T01:10:17.340292"
-  },
-  {
-    "title": "Annual Trucker’s Christmas Parade",
-    "url": "https://lostcoastoutpost.com/lowdown/events/36th-annual-truckers-christmas-parade/",
-    "location": "Eureka",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "6 p.m.",
-    "startDateIso": "2026-12-13T01:10:17.340292"
-  },
-  {
-    "title": "Nighttime, Bleater",
-    "url": "https://lostcoastoutpost.com/lowdown/events/nighttime-ny-bleater/",
-    "location": "The Miniplex at Richards’ Goat Tavern",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "9 p.m.",
-    "startDateIso": "2026-12-13T01:10:17.340292"
-  },
-  {
     "title": "50th Annual Fortuna Christmas Music Festival",
     "url": "https://lostcoastoutpost.com/lowdown/events/50th-annual-fortuna-christmas-music-festival/",
     "location": "Fortuna River Lodge",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "1-3 p.m.",
-    "startDateIso": "2026-12-13T01:10:17.340292"
+    "startDateIso": "2026-12-13T23:43:30.799737"
+  },
+  {
+    "title": "University Singers and Humboldt Chorale",
+    "url": "https://lostcoastoutpost.com/lowdown/events/university-singers-and-humboldt-chorale-2/",
+    "location": "Fulkerson Recital Hall",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "2 p.m.",
+    "startDateIso": "2026-12-13T23:43:30.799737"
   },
   {
     "title": "Mariachi de Humboldt",
@@ -109,7 +86,7 @@
     "location": "Gist Hall, HSU",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7:30 p.m.",
-    "startDateIso": "2026-12-13T01:10:17.340292"
+    "startDateIso": "2026-12-13T23:43:30.799737"
   },
   {
     "title": "Strange Meeting",
@@ -117,7 +94,34 @@
     "location": "The Basement",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-15T01:10:17.340292"
+    "startDateIso": "2026-12-15T23:43:30.799737"
+  },
+  {
+    "title": "Winter Cruise Paint Night at Lost Coast Brewery",
+    "url": "https://www.eventbrite.com/e/winter-cruise-paint-night-at-lost-coast-brewery-tickets-2005517520892",
+    "location": "Lost Coast Brewery & Cafe, 617 4th Street, Eureka, CA",
+    "source": "Eventbrite",
+    "startDate": "2026-12-17",
+    "detail_time": "",
+    "startDateIso": "2026-12-17T00:00:00"
+  },
+  {
+    "title": "The Connection Club: A Guided Speed Dating Experience [Ages 48-65ish]",
+    "url": "https://www.eventbrite.com/e/the-connection-club-a-guided-speed-dating-experience-ages-48-65ish-tickets-2003557350971",
+    "location": "Humboldt Bay Provisions, 205 G Street, Eureka, CA",
+    "source": "Eventbrite",
+    "startDate": "2026-12-17",
+    "detail_time": "",
+    "startDateIso": "2026-12-17T00:00:00"
+  },
+  {
+    "title": "Jackass’s Zach Holmes Headlines Savage Henry!",
+    "url": "https://www.eventbrite.com/e/jackasss-zach-holmes-headlines-savage-henry-tickets-2003473590441",
+    "location": "Savage Henry Comedy Club, 415 5th st, Eureka, CA",
+    "source": "Eventbrite",
+    "startDate": "2026-12-18",
+    "detail_time": "",
+    "startDateIso": "2026-12-18T00:00:00"
   },
   {
     "title": "Eureka Friday Night Market",
@@ -126,6 +130,15 @@
     "source": "Recurring local listing",
     "detail_time": "5:30-8:30 p.m.",
     "startDateIso": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "title": "Southern Humboldt Community Sacred Fire",
+    "url": "https://www.eventbrite.com/e/southern-humboldt-community-sacred-fire-tickets-2004548473445",
+    "location": "942 Redway Dr, 942 Redway Drive, Redway, CA",
+    "source": "Eventbrite",
+    "startDate": "2026-12-19",
+    "detail_time": "",
+    "startDateIso": "2026-12-19T00:00:00"
   },
   {
     "title": "The Late Models, Travis Rowdy",
@@ -144,6 +157,15 @@
     "startDateIso": "2026-12-20T00:00:00"
   },
   {
+    "title": "Winter Solstice GONG PUJA at Eagle House",
+    "url": "https://www.eventbrite.com/e/winter-solstice-gong-puja-at-eagle-house-tickets-2005646330164",
+    "location": "Eagle House, 139 2nd Street, Eureka, CA",
+    "source": "Eventbrite",
+    "startDate": "2026-12-21",
+    "detail_time": "",
+    "startDateIso": "2026-12-21T00:00:00"
+  },
+  {
     "title": "Christmas Eve Karaoke Party",
     "url": "https://lostcoastoutpost.com/lowdown/events/christmas-eve-karaoke-party/",
     "location": "Richards’ Goat Tavern",
@@ -152,11 +174,137 @@
     "startDateIso": "2026-12-24T00:00:00"
   },
   {
+    "title": "All That Glitters is Gold  ~ Historic Eagle House New Years Eve Ball",
+    "url": "https://www.eventbrite.com/e/all-that-glitters-is-gold-historic-eagle-house-new-years-eve-ball-tickets-2005661939853",
+    "location": "Eagle House, 139 2nd Street, Eureka, CA",
+    "source": "Eventbrite",
+    "startDate": "2026-12-31",
+    "detail_time": "",
+    "startDateIso": "2026-12-31T00:00:00"
+  },
+  {
+    "title": "RESET NYE Sober Rave",
+    "url": "https://www.eventbrite.com/e/reset-nye-sober-rave-tickets-2002356867292",
+    "location": "Redwood Acres Raceway, 3750 Harris Street, Eureka, CA",
+    "source": "Eventbrite",
+    "startDate": "2026-12-31",
+    "detail_time": "",
+    "startDateIso": "2026-12-31T00:00:00"
+  },
+  {
+    "title": "A Funky Ass New Year: Starchild Jr. & The Groove Allegiance",
+    "url": "https://www.eventbrite.com/e/a-funky-ass-new-year-starchild-jr-the-groove-allegiance-tickets-2004502501943",
+    "location": "The Eureka Theater, 612 F Street, Eureka, CA",
+    "source": "Eventbrite",
+    "startDate": "2026-12-31",
+    "detail_time": "",
+    "startDateIso": "2026-12-31T00:00:00"
+  },
+  {
+    "title": "Cultural Center Tours!",
+    "url": "https://www.eventbrite.com/e/cultural-center-tours-tickets-1999724399510",
+    "location": "Da Gou Rou Louwi’ Cultural Center, 417 2nd Street, Eureka, CA",
+    "source": "Eventbrite",
+    "startDate": "2027-01-02",
+    "detail_time": "",
+    "startDateIso": "2027-01-02T00:00:00"
+  },
+  {
     "title": "Arts! Alive",
     "url": "https://www.eurekamainstreet.org/events/",
     "location": "Downtown Eureka",
     "source": "Recurring local listing",
     "detail_time": "First Saturday of each month",
     "startDateIso": "2027-01-02T00:00:00+00:00"
+  },
+  {
+    "title": "BEEP BOOP BADDIES - A Drag and Burlesque show",
+    "url": "https://www.eventbrite.com/e/beep-boop-baddies-a-drag-and-burlesque-show-tickets-2005125092127",
+    "location": "415 5th St, 415 5th Street, Eureka, CA",
+    "source": "Eventbrite",
+    "startDate": "2027-01-08",
+    "detail_time": "",
+    "startDateIso": "2027-01-08T00:00:00"
+  },
+  {
+    "title": "Constellations by Nick Payne",
+    "url": "https://www.eventbrite.com/e/constellations-by-nick-payne-tickets-2005516440661",
+    "location": "EXIT Theatre, 890 G Street, Arcata, CA",
+    "source": "Eventbrite",
+    "startDate": "2027-01-15",
+    "detail_time": "",
+    "startDateIso": "2027-01-15T00:00:00"
+  },
+  {
+    "title": "Seattles Adam Tiller Headlines the Club!",
+    "url": "https://www.eventbrite.com/e/seattles-adam-tiller-headlines-the-club-tickets-2005998087279",
+    "location": "Savage Henry Comedy Club, 415 5th st, Eureka, CA",
+    "source": "Eventbrite",
+    "startDate": "2027-01-22",
+    "detail_time": "",
+    "startDateIso": "2027-01-22T00:00:00"
+  },
+  {
+    "title": "Stake Conference",
+    "url": "https://www.eventbrite.com/e/stake-conference-tickets-2003872931882",
+    "location": "The Church of Jesus Christ of Latter-day Saints, 1660 Heartwood Drive, Mckinleyville, CA",
+    "source": "Eventbrite",
+    "startDate": "2027-01-23",
+    "detail_time": "",
+    "startDateIso": "2027-01-23T00:00:00"
+  },
+  {
+    "title": "Fenix Flexin of Shoreline Mafia on \"the Rubberz tour\"",
+    "url": "https://www.eventbrite.com/e/fenix-flexin-of-shoreline-mafia-on-the-rubberz-tour-tickets-2003160276310",
+    "location": "Mateel Community Center, 59 Rusk Lane, Redway, CA",
+    "source": "Eventbrite",
+    "startDate": "2027-01-23",
+    "detail_time": "",
+    "startDateIso": "2027-01-23T00:00:00"
+  },
+  {
+    "title": "PLAYFUL ARCHITECTURE: Drawing in Colour and Monochrome",
+    "url": "https://www.eventbrite.co.uk/e/playful-architecture-drawing-in-colour-and-monochrome-tickets-2001505293211",
+    "location": "",
+    "source": "Eventbrite",
+    "startDate": "2027-01-23",
+    "detail_time": "",
+    "startDateIso": "2027-01-23T00:00:00"
+  },
+  {
+    "title": "Cozy Winter Paint & Sip",
+    "url": "https://www.eventbrite.com/e/cozy-winter-paint-sip-tickets-2006109599816",
+    "location": "Septentrio Barrel Room, 935 I Street, Arcata, CA",
+    "source": "Eventbrite",
+    "startDate": "2027-01-25",
+    "detail_time": "",
+    "startDateIso": "2027-01-25T00:00:00"
+  },
+  {
+    "title": "An evening with Steve Poltz",
+    "url": "https://www.eventbrite.com/e/an-evening-with-steve-poltz-tickets-1996159394484",
+    "location": "Trinidad Town Hall, 409 Trinity Street, Trinidad, CA",
+    "source": "Eventbrite",
+    "startDate": "2027-02-03",
+    "detail_time": "",
+    "startDateIso": "2027-02-03T00:00:00"
+  },
+  {
+    "title": "Dirty Cello at the Historic Eagle House in Eureka",
+    "url": "https://www.eventbrite.com/e/dirty-cello-at-the-historic-eagle-house-in-eureka-tickets-1990984412975",
+    "location": "Historic Eagle House, 139 2nd Street, Eureka, CA",
+    "source": "Eventbrite",
+    "startDate": "2027-02-05",
+    "detail_time": "",
+    "startDateIso": "2027-02-05T00:00:00"
+  },
+  {
+    "title": "Famous Comedian Corey O’Brien Headlines the Club!",
+    "url": "https://www.eventbrite.com/e/famous-comedian-corey-obrien-headlines-the-club-tickets-2005998116366",
+    "location": "Savage Henry Comedy Club, 415 5th st, Eureka, CA",
+    "source": "Eventbrite",
+    "startDate": "2027-04-09",
+    "detail_time": "",
+    "startDateIso": "2027-04-09T00:00:00"
   }
 ]
