@@ -1,51 +1,27 @@
 [
   {
-    "title": "Arcata Farmers' Market",
-    "url": "https://www.arcatafarmersmarket.com/",
-    "location": "Arcata Plaza",
-    "source": "Recurring local listing",
-    "detail_time": "Saturday mornings",
-    "startDateIso": "2026-12-13T00:00:00+00:00"
+    "title": "Film Screening: The River Remembers",
+    "url": "https://lostcoastoutpost.com/lowdown/events/film-screening-the-river-remembers/",
+    "location": "Humboldt Brews",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "5-7 p.m.",
+    "startDateIso": "2026-12-15T04:30:23.614252"
   },
   {
-    "title": "Annual Arcata Holiday Craft Market",
-    "url": "https://lostcoastoutpost.com/lowdown/events/annual-arcata-holiday-craft-market-2/",
-    "location": "Arcata Community Center",
+    "title": "BASIC, Blub",
+    "url": "https://lostcoastoutpost.com/lowdown/events/basic-philly-no-quarter-records-blub/",
+    "location": "The Miniplex at Richards’ Goat Tavern",
     "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "10 a.m.-4 p.m.",
-    "startDateIso": "2026-12-13T23:30:06.941901"
+    "detail_time": "7-9:30 p.m.",
+    "startDateIso": "2026-12-15T04:30:23.614252"
   },
   {
-    "title": "50th Annual Fortuna Christmas Music Festival",
-    "url": "https://lostcoastoutpost.com/lowdown/events/50th-annual-fortuna-christmas-music-festival/",
-    "location": "Fortuna River Lodge",
+    "title": "UnSilent Night",
+    "url": "https://lostcoastoutpost.com/lowdown/events/unsilent-night-an-interactive-soundscape-walk-by-p/",
+    "location": "The Sanctuary",
     "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "1-3 p.m.",
-    "startDateIso": "2026-12-13T23:30:06.941901"
-  },
-  {
-    "title": "University Singers and Humboldt Chorale",
-    "url": "https://lostcoastoutpost.com/lowdown/events/university-singers-and-humboldt-chorale-2/",
-    "location": "Fulkerson Recital Hall",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "2 p.m.",
-    "startDateIso": "2026-12-13T23:30:06.941901"
-  },
-  {
-    "title": "Disney’s Frozen: The Broadway Musical",
-    "url": "https://lostcoastoutpost.com/lowdown/events/disneys-frozen-the-broadway-musical-live-at-fernda/",
-    "location": "Ferndale Repertory Theatre",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "2 p.m.",
-    "startDateIso": "2026-12-13T23:30:06.941901"
-  },
-  {
-    "title": "Mariachi de Humboldt",
-    "url": "https://lostcoastoutpost.com/lowdown/events/mariachi-de-humboldt-2/",
-    "location": "Gist Hall, HSU",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "7:30 p.m.",
-    "startDateIso": "2026-12-13T23:30:06.941901"
+    "detail_time": "5:20 p.m.",
+    "startDateIso": "2026-12-16T04:30:23.614252"
   },
   {
     "title": "Strange Meeting",
@@ -53,7 +29,7 @@
     "location": "The Basement",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-15T23:30:06.941901"
+    "startDateIso": "2026-12-16T04:30:23.614252"
   },
   {
     "title": "Eureka Friday Night Market",
@@ -64,12 +40,28 @@
     "startDateIso": "2026-12-18T00:00:00+00:00"
   },
   {
+    "title": "Disney’s Frozen: The Broadway Musical",
+    "url": "https://lostcoastoutpost.com/lowdown/events/disneys-frozen-the-broadway-musical-live-at-fernda/",
+    "location": "Ferndale Repertory Theatre",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "7:30 p.m.",
+    "startDateIso": "2026-12-18T04:30:23.614252"
+  },
+  {
     "title": "The Late Models, Travis Rowdy",
     "url": "https://lostcoastoutpost.com/lowdown/events/local-showcase-w-the-late-models-travis-rowdy/",
     "location": "Richards’ Goat Tavern",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "9 p.m.",
-    "startDateIso": "2026-12-19T23:30:06.941901"
+    "startDateIso": "2026-12-19T04:30:23.614252"
+  },
+  {
+    "title": "Arcata Farmers' Market",
+    "url": "https://www.arcatafarmersmarket.com/",
+    "location": "Arcata Plaza",
+    "source": "Recurring local listing",
+    "detail_time": "Saturday mornings",
+    "startDateIso": "2026-12-20T00:00:00+00:00"
   },
   {
     "title": "Annual Lighted Tractor Parade",
@@ -77,7 +69,7 @@
     "location": "Ferndale",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "4:30-7 p.m.",
-    "startDateIso": "2026-12-20T00:00:00"
+    "startDateIso": "2026-12-20T04:30:23.614252"
   },
   {
     "title": "Christmas Eve Karaoke Party",
