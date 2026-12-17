@@ -1,11 +1,19 @@
 [
   {
-    "title": "Sci-Fi Night: The Shining (1980)",
-    "url": "https://lostcoastoutpost.com/lowdown/events/sci-fi-night-the-shining-1984/",
-    "location": "Arcata Theatre Lounge",
+    "title": "Occult Blood, Hexenvald, Psyop Victim",
+    "url": "https://lostcoastoutpost.com/lowdown/events/occult-blood-hexenvald-psyop-victim/",
+    "location": "The Siren’s Song Tavern",
     "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "6-9:30 p.m.",
-    "startDateIso": "2026-12-16T18:39:42.795603"
+    "detail_time": "7:30 p.m.",
+    "startDateIso": "2026-12-17T14:52:39.977149"
+  },
+  {
+    "title": "Claire Bent Jazz Quintet",
+    "url": "https://lostcoastoutpost.com/lowdown/events/claire-bent-jazz-quintet-27/",
+    "location": "The Basement",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "8-11 p.m.",
+    "startDateIso": "2026-12-17T14:52:39.977149"
   },
   {
     "title": "Eureka Friday Night Market",
@@ -21,7 +29,16 @@
     "location": "Ferndale Repertory Theatre",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7:30 p.m.",
-    "startDateIso": "2026-12-18T18:39:42.795603"
+    "startDateIso": "2026-12-18T14:52:39.977149"
+  },
+  {
+    "title": "The Elf Experience",
+    "url": "https://community.northcoastjournal.com/event/the-elf-experience-35094287",
+    "location": "Dell'Arte's Carlo Theatre",
+    "source": "North Coast Journal",
+    "detail_time": "Sat., Dec. 19, 11 a.m.-12:30 p.m. & 6-7:30 p.m., Sun., Dec. 20, 12-1:30 p.m. and Mon., Dec. 21, 3-4:30 p.m.",
+    "startDate": "2026-12-19T11:00:00-08:00",
+    "startDateIso": "2026-12-19T11:00:00-08:00"
   },
   {
     "title": "The Late Models, Travis Rowdy",
@@ -29,7 +46,7 @@
     "location": "Richards’ Goat Tavern",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "9 p.m.",
-    "startDateIso": "2026-12-19T18:39:42.795603"
+    "startDateIso": "2026-12-19T14:52:39.977149"
   },
   {
     "title": "Arcata Farmers' Market",
@@ -45,7 +62,7 @@
     "location": "Ferndale",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "4:30-7 p.m.",
-    "startDateIso": "2026-12-20T18:39:42.795603"
+    "startDateIso": "2026-12-20T14:52:39.977149"
   },
   {
     "title": "Strange Meeting",
@@ -53,7 +70,7 @@
     "location": "The Basement",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-22T18:39:42.795603"
+    "startDateIso": "2026-12-22T14:52:39.977149"
   },
   {
     "title": "Christmas Eve Karaoke Party",
