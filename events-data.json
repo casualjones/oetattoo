@@ -1,21 +1,5 @@
 [
   {
-    "title": "Occult Blood, Hexenvald, Psyop Victim",
-    "url": "https://lostcoastoutpost.com/lowdown/events/occult-blood-hexenvald-psyop-victim/",
-    "location": "The Siren’s Song Tavern",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "7:30 p.m.",
-    "startDateIso": "2026-12-17T14:52:39.977149"
-  },
-  {
-    "title": "Claire Bent Jazz Quintet",
-    "url": "https://lostcoastoutpost.com/lowdown/events/claire-bent-jazz-quintet-27/",
-    "location": "The Basement",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "8-11 p.m.",
-    "startDateIso": "2026-12-17T14:52:39.977149"
-  },
-  {
     "title": "Eureka Friday Night Market",
     "url": "https://lostcoastoutpost.com/lowdown/events/eureka-friday-night-market-16/",
     "location": "Old Town Eureka",
@@ -24,21 +8,76 @@
     "startDateIso": "2026-12-18T00:00:00+00:00"
   },
   {
+    "title": "A Vince Guaraldi Christmas",
+    "url": "https://lostcoastoutpost.com/lowdown/events/a-vince-guaraldi-christmas/",
+    "location": "Arcata Playhouse",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "7-9:30 p.m.",
+    "startDateIso": "2026-12-18T14:41:20.942139"
+  },
+  {
     "title": "Disney’s Frozen: The Broadway Musical",
     "url": "https://lostcoastoutpost.com/lowdown/events/disneys-frozen-the-broadway-musical-live-at-fernda/",
     "location": "Ferndale Repertory Theatre",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7:30 p.m.",
-    "startDateIso": "2026-12-18T14:52:39.977149"
+    "startDateIso": "2026-12-18T14:41:20.942139"
+  },
+  {
+    "title": "Jelly Works, The Liabilities, Lashrd!",
+    "url": "https://lostcoastoutpost.com/lowdown/events/kramp-rock-featuring-jelly-works-the-liabilities-a/",
+    "location": "Kaptain’s Quarters",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "8 p.m.",
+    "startDateIso": "2026-12-18T14:41:20.942139"
+  },
+  {
+    "title": "Jackass’s Zach Holmes",
+    "url": "https://lostcoastoutpost.com/lowdown/events/jackasss-zach-holmes-headlines-savage-henry/",
+    "location": "Savage Henry Comedy Club",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "8 p.m.",
+    "startDateIso": "2026-12-18T14:41:20.942139"
+  },
+  {
+    "title": "Dross, Brain Dead Rejects, Far From Flaccid, Robert X Williams",
+    "url": "https://lostcoastoutpost.com/lowdown/events/live-bands-dross-long-beach-grindcore-brain-dead-r/",
+    "location": "The Shanty",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "9 p.m.-1 a.m.",
+    "startDateIso": "2026-12-18T14:41:20.942139"
+  },
+  {
+    "title": "Hyperion",
+    "url": "https://lostcoastoutpost.com/lowdown/events/hyperion-a-night-of-funk/",
+    "location": "The Basement",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "9 p.m.-midnight",
+    "startDateIso": "2026-12-18T14:41:20.942139"
+  },
+  {
+    "title": "The Nutcracker Ballet",
+    "url": "https://lostcoastoutpost.com/lowdown/events/nutcracker-ballet/",
+    "location": "Van Duzer Theater",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "2 p.m.",
+    "startDateIso": "2026-12-19T14:41:20.942139"
   },
   {
     "title": "The Elf Experience",
-    "url": "https://community.northcoastjournal.com/event/the-elf-experience-35094287",
-    "location": "Dell'Arte's Carlo Theatre",
-    "source": "North Coast Journal",
-    "detail_time": "Sat., Dec. 19, 11 a.m.-12:30 p.m. & 6-7:30 p.m., Sun., Dec. 20, 12-1:30 p.m. and Mon., Dec. 21, 3-4:30 p.m.",
-    "startDate": "2026-12-19T11:00:00-08:00",
-    "startDateIso": "2026-12-19T11:00:00-08:00"
+    "url": "https://lostcoastoutpost.com/lowdown/events/the-elf-experience/",
+    "location": "Dell’Arte’s Carlo Theatre",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "6-7:30 p.m.",
+    "startDateIso": "2026-12-19T14:41:20.942139"
+  },
+  {
+    "title": "The Late Models, Travis Rowdy",
+    "url": "https://lostcoastoutpost.com/lowdown/events/the-late-models-travis-rowdy-and-more-tba/",
+    "location": "The Miniplex at Richards’ Goat Tavern",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "9 p.m.",
+    "startDateIso": "2026-12-19T14:41:20.942139"
   },
   {
     "title": "The Late Models, Travis Rowdy",
@@ -46,7 +85,7 @@
     "location": "Richards’ Goat Tavern",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "9 p.m.",
-    "startDateIso": "2026-12-19T14:52:39.977149"
+    "startDateIso": "2026-12-19T14:41:20.942139"
   },
   {
     "title": "Arcata Farmers' Market",
@@ -62,7 +101,7 @@
     "location": "Ferndale",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "4:30-7 p.m.",
-    "startDateIso": "2026-12-20T14:52:39.977149"
+    "startDateIso": "2026-12-20T14:41:20.942139"
   },
   {
     "title": "Strange Meeting",
@@ -70,7 +109,7 @@
     "location": "The Basement",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-22T14:52:39.977149"
+    "startDateIso": "2026-12-22T14:41:20.942139"
   },
   {
     "title": "Christmas Eve Karaoke Party",
@@ -78,7 +117,7 @@
     "location": "Richards’ Goat Tavern",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "8 p.m.",
-    "startDateIso": "2026-12-24T00:00:00"
+    "startDateIso": "2026-12-24T14:41:20.942139"
   },
   {
     "title": "Arts! Alive",
