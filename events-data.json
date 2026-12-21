@@ -1,43 +1,11 @@
 [
   {
-    "title": "Arcata Farmers' Market",
-    "url": "https://www.arcatafarmersmarket.com/",
-    "location": "Arcata Plaza",
-    "source": "Recurring local listing",
-    "detail_time": "Saturday mornings",
-    "startDateIso": "2026-12-20T00:00:00+00:00"
-  },
-  {
     "title": "The Elf Experience",
     "url": "https://lostcoastoutpost.com/lowdown/events/the-elf-experience/",
     "location": "Dell’Arte’s Carlo Theatre",
     "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "noon-1:30 p.m.",
-    "startDateIso": "2026-12-20T14:04:41.068638"
-  },
-  {
-    "title": "Disney’s Frozen: The Broadway Musical",
-    "url": "https://lostcoastoutpost.com/lowdown/events/disneys-frozen-the-broadway-musical-live-at-fernda/",
-    "location": "Ferndale Repertory Theatre",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "2 p.m.",
-    "startDateIso": "2026-12-20T14:04:41.068638"
-  },
-  {
-    "title": "The Nutcracker Ballet",
-    "url": "https://lostcoastoutpost.com/lowdown/events/nutcracker-ballet/",
-    "location": "Van Duzer Theater",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "2 p.m.",
-    "startDateIso": "2026-12-20T14:04:41.068638"
-  },
-  {
-    "title": "Annual Lighted Tractor Parade",
-    "url": "https://lostcoastoutpost.com/lowdown/events/lighted-tractor-parade-2/",
-    "location": "Ferndale",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "4:30-7 p.m.",
-    "startDateIso": "2026-12-20T14:04:41.068638"
+    "detail_time": "3-4:30 p.m.",
+    "startDateIso": "2026-12-21T17:35:07.885184"
   },
   {
     "title": "Strange Meeting",
@@ -45,7 +13,7 @@
     "location": "The Basement",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-22T14:04:41.068638"
+    "startDateIso": "2026-12-22T17:35:07.885184"
   },
   {
     "title": "Christmas Eve Karaoke Party",
@@ -53,7 +21,7 @@
     "location": "Richards’ Goat Tavern",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "8 p.m.",
-    "startDateIso": "2026-12-24T14:04:41.068638"
+    "startDateIso": "2026-12-24T17:35:07.885184"
   },
   {
     "title": "Eureka Friday Night Market",
@@ -62,6 +30,14 @@
     "source": "Recurring local listing",
     "detail_time": "5:30-8:30 p.m.",
     "startDateIso": "2026-12-25T00:00:00+00:00"
+  },
+  {
+    "title": "Arcata Farmers' Market",
+    "url": "https://www.arcatafarmersmarket.com/",
+    "location": "Arcata Plaza",
+    "source": "Recurring local listing",
+    "detail_time": "Saturday mornings",
+    "startDateIso": "2026-12-27T00:00:00+00:00"
   },
   {
     "title": "Arts! Alive",
