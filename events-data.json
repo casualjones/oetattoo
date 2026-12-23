@@ -1,19 +1,11 @@
 [
   {
-    "title": "Strange Meeting",
-    "url": "https://lostcoastoutpost.com/lowdown/events/strange-meeting-5/",
-    "location": "The Basement",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-22T15:34:22.805635"
-  },
-  {
     "title": "Christmas Eve Karaoke Party",
     "url": "https://lostcoastoutpost.com/lowdown/events/christmas-eve-karaoke-party/",
     "location": "Richards’ Goat Tavern",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "8 p.m.",
-    "startDateIso": "2026-12-24T15:34:22.805635"
+    "startDateIso": "2026-12-24T15:30:56.498062"
   },
   {
     "title": "Eureka Friday Night Market",
@@ -30,6 +22,54 @@
     "source": "Recurring local listing",
     "detail_time": "Saturday mornings",
     "startDateIso": "2026-12-27T00:00:00+00:00"
+  },
+  {
+    "title": "Strange Meeting",
+    "url": "https://lostcoastoutpost.com/lowdown/events/strange-meeting-5/",
+    "location": "The Basement",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "7 p.m.",
+    "startDateIso": "2026-12-29T15:30:56.498062"
+  },
+  {
+    "title": "NYE Party on New York Time",
+    "url": "https://lostcoastoutpost.com/lowdown/events/nye-party-on-new-york-time-family-friendly/",
+    "location": "Humboldt Grange",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "7-9:30 p.m.",
+    "startDateIso": "2026-12-31T00:00:00"
+  },
+  {
+    "title": "New Year’s Eve Karaoke Party",
+    "url": "https://lostcoastoutpost.com/lowdown/events/new-years-eve-karaoke-party-2/",
+    "location": "Richards’ Goat Tavern",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "8 p.m.",
+    "startDateIso": "2026-12-31T00:00:00"
+  },
+  {
+    "title": "The Undercovers NYE!",
+    "url": "https://lostcoastoutpost.com/lowdown/events/blue-lake-casino-hotel-presents-the-undercovers-ny/",
+    "location": "Blue Lake Casino Hotel",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "9 p.m.",
+    "startDateIso": "2026-12-31T00:00:00"
+  },
+  {
+    "title": "New Year’s Eve Party: All That Glitters is Gold",
+    "url": "https://lostcoastoutpost.com/lowdown/events/new-years-eve-party-all-that-glitters-is-gold/",
+    "location": "The Historic Eagle House",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "9 p.m.-3 a.m.",
+    "startDateIso": "2026-12-31T00:00:00"
+  },
+  {
+    "title": "Bella Rayne & Friends",
+    "url": "https://lostcoastoutpost.com/lowdown/events/bella-rayne-friends/",
+    "location": "Humboldt Brews",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "9 p.m.",
+    "startDateIso": "2026-12-31T00:00:00"
   },
   {
     "title": "Arts! Alive",
