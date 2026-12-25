@@ -1,13 +1,5 @@
 [
   {
-    "title": "Christmas Eve Karaoke Party",
-    "url": "https://lostcoastoutpost.com/lowdown/events/christmas-eve-karaoke-party/",
-    "location": "Richards’ Goat Tavern",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "8 p.m.",
-    "startDateIso": "2026-12-24T15:26:07.357646"
-  },
-  {
     "title": "Eureka Friday Night Market",
     "url": "https://lostcoastoutpost.com/lowdown/events/eureka-friday-night-market-16/",
     "location": "Old Town Eureka",
@@ -29,7 +21,7 @@
     "location": "The Basement",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-29T15:26:07.357646"
+    "startDateIso": "2026-12-29T15:29:08.841561"
   },
   {
     "title": "NYE Party on New York Time",
@@ -37,7 +29,7 @@
     "location": "Humboldt Grange",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7-9:30 p.m.",
-    "startDateIso": "2026-12-31T00:00:00"
+    "startDateIso": "2026-12-31T15:29:08.841561"
   },
   {
     "title": "New Year’s Eve Karaoke Party",
@@ -45,7 +37,7 @@
     "location": "Richards’ Goat Tavern",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "8 p.m.",
-    "startDateIso": "2026-12-31T00:00:00"
+    "startDateIso": "2026-12-31T15:29:08.841561"
   },
   {
     "title": "The Undercovers NYE!",
@@ -53,7 +45,7 @@
     "location": "Blue Lake Casino Hotel",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "9 p.m.",
-    "startDateIso": "2026-12-31T00:00:00"
+    "startDateIso": "2026-12-31T15:29:08.841561"
   },
   {
     "title": "New Year’s Eve Party: All That Glitters is Gold",
@@ -61,7 +53,7 @@
     "location": "The Historic Eagle House",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "9 p.m.-3 a.m.",
-    "startDateIso": "2026-12-31T00:00:00"
+    "startDateIso": "2026-12-31T15:29:08.841561"
   },
   {
     "title": "Bella Rayne & Friends",
@@ -69,7 +61,7 @@
     "location": "Humboldt Brews",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "9 p.m.",
-    "startDateIso": "2026-12-31T00:00:00"
+    "startDateIso": "2026-12-31T15:29:08.841561"
   },
   {
     "title": "Arts! Alive",
