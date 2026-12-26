@@ -1,13 +1,5 @@
 [
   {
-    "title": "Eureka Friday Night Market",
-    "url": "https://lostcoastoutpost.com/lowdown/events/eureka-friday-night-market-16/",
-    "location": "Old Town Eureka",
-    "source": "Recurring local listing",
-    "detail_time": "5:30-8:30 p.m.",
-    "startDateIso": "2026-12-25T00:00:00+00:00"
-  },
-  {
     "title": "Arcata Farmers' Market",
     "url": "https://www.arcatafarmersmarket.com/",
     "location": "Arcata Plaza",
@@ -21,7 +13,7 @@
     "location": "The Basement",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-29T15:29:08.841561"
+    "startDateIso": "2026-12-29T14:41:11.406286"
   },
   {
     "title": "NYE Party on New York Time",
@@ -29,7 +21,7 @@
     "location": "Humboldt Grange",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7-9:30 p.m.",
-    "startDateIso": "2026-12-31T15:29:08.841561"
+    "startDateIso": "2026-12-31T14:41:11.406286"
   },
   {
     "title": "New Year’s Eve Karaoke Party",
@@ -37,15 +29,7 @@
     "location": "Richards’ Goat Tavern",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "8 p.m.",
-    "startDateIso": "2026-12-31T15:29:08.841561"
-  },
-  {
-    "title": "The Undercovers NYE!",
-    "url": "https://lostcoastoutpost.com/lowdown/events/blue-lake-casino-hotel-presents-the-undercovers-ny/",
-    "location": "Blue Lake Casino Hotel",
-    "source": "Lost Coast Outpost Lowdown",
-    "detail_time": "9 p.m.",
-    "startDateIso": "2026-12-31T15:29:08.841561"
+    "startDateIso": "2026-12-31T14:41:11.406286"
   },
   {
     "title": "New Year’s Eve Party: All That Glitters is Gold",
@@ -53,7 +37,15 @@
     "location": "The Historic Eagle House",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "9 p.m.-3 a.m.",
-    "startDateIso": "2026-12-31T15:29:08.841561"
+    "startDateIso": "2026-12-31T14:41:11.406286"
+  },
+  {
+    "title": "The Undercovers NYE!",
+    "url": "https://lostcoastoutpost.com/lowdown/events/blue-lake-casino-hotel-presents-the-undercovers-ny/",
+    "location": "Blue Lake Casino Hotel",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "9 p.m.",
+    "startDateIso": "2026-12-31T14:41:11.406286"
   },
   {
     "title": "Bella Rayne & Friends",
@@ -61,7 +53,15 @@
     "location": "Humboldt Brews",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "9 p.m.",
-    "startDateIso": "2026-12-31T15:29:08.841561"
+    "startDateIso": "2026-12-31T14:41:11.406286"
+  },
+  {
+    "title": "Eureka Friday Night Market",
+    "url": "https://lostcoastoutpost.com/lowdown/events/eureka-friday-night-market-16/",
+    "location": "Old Town Eureka",
+    "source": "Recurring local listing",
+    "detail_time": "5:30-8:30 p.m.",
+    "startDateIso": "2027-01-01T00:00:00+00:00"
   },
   {
     "title": "Arts! Alive",
