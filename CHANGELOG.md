@@ -6,6 +6,10 @@ Branch: `master` (GitHub Pages)
 
 VS Code: pull `origin/master` before editing. See `VSCODE.md`.
 
+## 2026-12-28
+
+- #ₛ seasonal rhythm: calculate equinoxes and solstices for the selected year and display exact local event times; keep calculator results and place suggestions in sync with current inputs.
+
 ## 2026-11-26
 
 - Tools · Grid Reference: the transfer size and cell measurements are printed in the white margin under the grid, so the downloaded PNG carries the same note as the page.

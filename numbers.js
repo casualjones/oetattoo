@@ -472,6 +472,8 @@
 
     let selectedPlace = null;
     let placeTimer = null;
+    let placeSearchId = 0;
+    let roomInitialized = false;
 
     function reduceNumber(n, keepMasters = true) {
         n = Math.abs(parseInt(n, 10) || 0);
@@ -638,6 +640,9 @@
         const date = new Date(Date.UTC(year, month - 1, day));
         return date.getUTCFullYear() === year && date.getUTCMonth() === month - 1 && date.getUTCDate() === day ? { year, month, day } : null;
     }
+    function localIsoDate(date = new Date()) {
+        return date.getFullYear() + '-' + String(date.getMonth() + 1).padStart(2, '0') + '-' + String(date.getDate()).padStart(2, '0');
+    }
     function zonedTimeToUtc(y, mo, d, hh, mm, timeZone) {
         const utcGuess = Date.UTC(y, mo - 1, d, hh, mm, 0);
         if (!timeZone) return new Date(utcGuess);
@@ -760,6 +765,8 @@
         list.querySelectorAll('button').forEach((btn) => {
             btn.addEventListener('click', () => {
                 const r = results[+btn.dataset.i];
+                placeSearchId++;
+                clearTimeout(placeTimer);
                 selectedPlace = r;
                 document.getElementById('n-place').value = [r.name, r.admin1, r.country].filter(Boolean).join(', ');
                 document.getElementById('n-place-meta').textContent = r.latitude.toFixed(3) + '°, ' + r.longitude.toFixed(3) + '° · ' + (r.timezone || 'timezone unknown');
@@ -1087,8 +1094,10 @@
             return;
         }
         const name = document.getElementById('n-name').value.trim();
-        const nameSeed = name.split('').reduce((sum, ch) => sum + letterValue(ch), 0);
-        const seedText = isoDate + '|' + year + '-' + month + '-' + day + '|' + name.toLowerCase();
+        const selectedPersonalDay = personalDay(isoDate, year, month, day);
+        const normalizedName = name.toUpperCase().replace(/[^A-Z]/g, '');
+        const nameSeed = normalizedName.split('').reduce((sum, ch) => sum + letterValue(ch), 0);
+        const seedText = isoDate + '|' + year + '-' + month + '-' + day + '|' + selectedPersonalDay + '|' + normalizedName + '|' + nameSeed;
         const seed = Array.from(seedText).reduce((hash, character) => ((hash * 31) + character.charCodeAt(0)) >>> 0, 2166136261);
         const lineSeed = (index, salt) => {
             let value = (seed + Math.imul(index + 1, salt)) >>> 0;
@@ -1125,7 +1134,7 @@
         const changingCount = changing.filter(Boolean).length;
         const pattern = lines.map((line) => line ? 'yang' : 'yin').join(' · ');
         const changedPattern = changedLines.map((line) => line ? 'yang' : 'yin').join(' · ');
-        const method = 'The six lines are a deterministic study pattern, not a traditional coin or yarrow-cast simulation. It combines the birth date, selected date, personal day, and name values so the same inputs return the same image. The graphic is read from the bottom upward: solid is yang (1), broken is yin (0), and the first three lines form the lower trigram while the last three form the upper trigram. ' + (changingCount ? changingCount + ' line' + (changingCount === 1 ? ' is' : 's are') + ' marked for movement.' : 'No lines are marked for movement today.');
+        const method = 'The six lines are a deterministic study pattern, not a traditional coin or yarrow-cast simulation. Its seed uses the birth date, selected date, calculated personal-day number, and normalized A–Z name pattern with its letter sum; the same inputs return the same image. The graphic is read from the bottom upward: solid is yang (1), broken is yin (0), and the first three lines form the lower trigram while the last three form the upper trigram. ' + (changingCount ? changingCount + ' line' + (changingCount === 1 ? ' is' : 's are') + ' marked for movement.' : 'No lines are marked for movement today.');
         const primaryQuestion = ICHING_PROMPTS[hexIndex % ICHING_PROMPTS.length];
         const secondQuestion = ICHING_PROMPTS[(hexIndex + 8) % ICHING_PROMPTS.length];
         const thirdQuestion = ICHING_PROMPTS[(hexIndex + 16) % ICHING_PROMPTS.length];
@@ -1146,17 +1155,50 @@
         }
         const universal = universalYear(year);
         const personal = personalYear(isoDate, year);
+        let seasons;
+        try {
+            seasons = Astronomy.Seasons(year);
+        } catch (err) {
+            target.innerHTML = '<p class="error-text">Seasonal dates are unavailable because the astronomy library could not calculate them.</p>';
+            console.warn('Seasonal calculation failed:', err);
+            return;
+        }
+        const dateFormat = new Intl.DateTimeFormat(undefined, {
+            month: 'short', day: 'numeric', year: 'numeric',
+            hour: 'numeric', minute: '2-digit', timeZoneName: 'short'
+        });
+        const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
         const gates = [
-            { date: year + '-03-20', name: 'March equinox', sign: 'Aries', note: 'Balance point: equal day and night, then a turn toward outward growth.' },
-            { date: year + '-06-21', name: 'June solstice', sign: 'Cancer', note: 'Peak light: visibility, nourishment, and the question of what you want to sustain.' },
-            { date: year + '-09-22', name: 'September equinox', sign: 'Libra', note: 'Balance point: equal day and night, then a turn toward gathering and release.' },
-            { date: year + '-12-21', name: 'December solstice', sign: 'Capricorn', note: 'Deep reset: least light, long structure, and the seed of the next return.' }
+            { key: 'mar_equinox', name: 'March equinox', sign: 'Aries', note: 'Balance point: equal day and night, then a turn toward outward growth.' },
+            { key: 'jun_solstice', name: 'June solstice', sign: 'Cancer', note: 'Peak light: visibility, nourishment, and the question of what you want to sustain.' },
+            { key: 'sep_equinox', name: 'September equinox', sign: 'Libra', note: 'Balance point: equal day and night, then a turn toward gathering and release.' },
+            { key: 'dec_solstice', name: 'December solstice', sign: 'Capricorn', note: 'Deep reset: least light, long structure, and the seed of the next return.' }
         ];
-        const gateHtml = gates.map((gate) => '<div class="astro-turn"><strong>' + gate.name + '</strong><span>' + gate.date + ' · Sun enters ' + gate.sign + '</span><span>' + gate.note + '</span></div>').join('');
+        let gateHtml;
+        try {
+            gateHtml = gates.map((gate) => {
+                const eventDate = seasons[gate.key] && seasons[gate.key].date;
+                if (!(eventDate instanceof Date) || Number.isNaN(eventDate.getTime())) {
+                    throw new Error('Astronomy library returned an invalid date for ' + gate.name + '.');
+                }
+                return '<div class="astro-turn"><strong>' + gate.name + '</strong><span>' + escapeHtml(dateFormat.format(eventDate)) + ' · Sun enters ' + gate.sign + '</span><span>' + gate.note + '</span></div>';
+            }).join('');
+        } catch (err) {
+            target.innerHTML = '<p class="error-text">Seasonal dates are unavailable because the astronomy library returned invalid event data.</p>';
+            console.warn('Seasonal event data was invalid:', err);
+            return;
+        }
         const blend = universal === personal
             ? 'Your personal year matches the universal year (' + universal + '). The outer rhythm and your inner chapter are speaking in the same number; notice where that alignment feels supportive and where it asks for more responsibility.'
             : 'The universal year is ' + universal + ' (' + meaningTitle(universal) + '), while your personal year is ' + personal + ' (' + meaningTitle(personal) + '). The world is the weather; your personal year is how you move through it. Neither number cancels the other.';
-        target.innerHTML = '<div class="result-block"><h4>Universal ' + year + ' · ' + universal + ' · ' + escapeHtml(meaningTitle(universal)) + '</h4><p class="astro-balance">' + escapeHtml(blend) + '</p></div><div class="astro-turns">' + gateHtml + '</div><p class="astro-balance"><strong>How to use the gates:</strong> near an equinox, ask what needs rebalancing; near a solstice, ask what is peaking, quieting, or ready to change direction. Then compare that answer with your personal month and day in the calendar above.</p>';
+        target.innerHTML = '<div class="result-block"><h4>Universal ' + year + ' · ' + universal + ' · ' + escapeHtml(meaningTitle(universal)) + '</h4><p class="astro-balance">' + escapeHtml(blend) + '</p></div><div class="astro-turns">' + gateHtml + '</div><p class="astro-balance"><strong>Seasonal turning points:</strong> exact event times are shown in your local timezone (' + escapeHtml(timeZone || 'browser timezone') + '). The equinoxes and solstices mark the Sun’s tropical sign changes; they are not fixed calendar dates. Compare each point with your personal month and day in the calendar above.</p>';
+    }
+    function clearCalculatedResults() {
+        document.getElementById('n-core-results').innerHTML = '';
+        document.getElementById('protective-symbols').innerHTML = '<div class="result-block"><p class="page-note">Enter a birth date and name above, then Calculate all to reveal your combination.</p></div>';
+        document.getElementById('n-natal').innerHTML = 'Enter birth data above, then Calculate all.';
+        document.getElementById('human-design-result').innerHTML = '<p class="page-note">Enter birth date, time, and birthplace above, then Calculate all to generate the bodygraph data.</p>';
+        renderCalendar(null);
     }
     function calculateAll() {
         const iso = document.getElementById('n-birth').value;
@@ -1164,6 +1206,7 @@
         const time = document.getElementById('n-time').value;
         const core = document.getElementById('n-core-results');
         const natal = document.getElementById('n-natal');
+        clearCalculatedResults();
         if (!iso) {
             core.classList.remove('nums-hidden');
             core.innerHTML = '<p class="error-text">Birth date is required.</p>';
@@ -1172,6 +1215,11 @@
         if (!parseIsoDate(iso)) {
             core.classList.remove('nums-hidden');
             core.innerHTML = '<p class="error-text">Please choose a real calendar date.</p>';
+            return;
+        }
+        if (iso > localIsoDate()) {
+            core.classList.remove('nums-hidden');
+            core.innerHTML = '<p class="error-text">Birth date cannot be in the future.</p>';
             return;
         }
         const lp = lifePathFromDate(iso);
@@ -1187,22 +1235,33 @@
             renderNatal(natalChart, lp);
             renderHumanDesign(natalChart);
         }
-        catch (err) { natal.innerHTML = '<p class="error-text">Could not cast the chart. ' + escapeHtml(err.message || String(err)) + '</p>'; }
+        catch (err) {
+            natal.innerHTML = '<p class="error-text">Could not cast the chart. ' + escapeHtml(err.message || String(err)) + '</p>';
+            document.getElementById('human-design-result').innerHTML = '<p class="error-text">Human Design could not be calculated because the natal chart failed.</p>';
+        }
         renderCalendar(iso);
     }
     function initPlaceSearch() {
         const input = document.getElementById('n-place');
         const list = document.getElementById('n-place-suggest');
         input.addEventListener('input', () => {
+            const requestId = ++placeSearchId;
             selectedPlace = null;
             document.getElementById('n-place-meta').textContent = '';
             const q = input.value.trim();
             clearTimeout(placeTimer);
+            list.classList.add('nums-hidden');
+            list.innerHTML = '';
             if (q.length < 2) { list.classList.add('nums-hidden'); list.innerHTML = ''; return; }
+            document.getElementById('n-place-meta').textContent = 'Searching places…';
             placeTimer = setTimeout(async () => {
                 try {
-                    renderPlaceSuggest(await searchPlaces(q));
+                    const results = await searchPlaces(q);
+                    if (requestId !== placeSearchId || input.value.trim() !== q) return;
+                    renderPlaceSuggest(results);
+                    document.getElementById('n-place-meta').textContent = results.length ? '' : 'No matching places found.';
                 } catch (err) {
+                    if (requestId !== placeSearchId || input.value.trim() !== q) return;
                     list.classList.add('nums-hidden');
                     document.getElementById('n-place-meta').textContent = 'Place search unavailable. You can still calculate without a birthplace.';
                     console.warn('Place search failed:', err);
@@ -1212,11 +1271,15 @@
         document.addEventListener('click', (e) => { if (!e.target.closest('.place-wrap')) list.classList.add('nums-hidden'); });
     }
     function initRoom() {
+        if (roomInitialized) return;
+        roomInitialized = true;
         renderMeanings(); renderColors(); renderCrystals(); renderSymbolLibrary(); renderHumanDesignGuide(); initPlaceSearch();
         const lockBtn = document.getElementById('nums-lock');
         if (lockBtn) lockBtn.onclick = lock;
         const calc = document.getElementById('n-calc');
         if (calc) calc.onclick = calculateAll;
+        const birthDate = document.getElementById('n-birth');
+        if (birthDate) birthDate.max = localIsoDate();
         const month = document.getElementById('n-month');
         if (month) {
             const now = new Date();
