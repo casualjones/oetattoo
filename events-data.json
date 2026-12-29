@@ -5,61 +5,7 @@
     "location": "The Basement",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7 p.m.",
-    "startDateIso": "2026-12-29T18:34:25.552616"
-  },
-  {
-    "title": "All That Glitters is Gold  ~ Historic Eagle House New Years Eve Ball",
-    "url": "https://www.eventbrite.com/e/all-that-glitters-is-gold-historic-eagle-house-new-years-eve-ball-tickets-2005661939853",
-    "location": "Eagle House, 139 2nd Street, Eureka, CA",
-    "source": "Eventbrite",
-    "startDate": "2026-12-31",
-    "detail_time": "",
-    "startDateIso": "2026-12-31T00:00:00"
-  },
-  {
-    "title": "A Funky Ass New Year: Starchild Jr. & The Groove Allegiance",
-    "url": "https://www.eventbrite.com/e/a-funky-ass-new-year-starchild-jr-the-groove-allegiance-tickets-2004502501943",
-    "location": "The Eureka Theater, 612 F Street, Eureka, CA",
-    "source": "Eventbrite",
-    "startDate": "2026-12-31",
-    "detail_time": "",
-    "startDateIso": "2026-12-31T00:00:00"
-  },
-  {
-    "title": "RESET NYE Sober Rave",
-    "url": "https://www.eventbrite.com/e/reset-nye-sober-rave-tickets-2002356867292",
-    "location": "Redwood Acres Raceway, 3750 Harris Street, Eureka, CA",
-    "source": "Eventbrite",
-    "startDate": "2026-12-31",
-    "detail_time": "",
-    "startDateIso": "2026-12-31T00:00:00"
-  },
-  {
-    "title": "NYE 2027 w/ Knyght Ryder (80s/90s)  Lighthouse Huntington",
-    "url": "https://www.eventbrite.com/e/nye-2027-w-knyght-ryder-80s90s-lighthouse-huntington-tickets-2004096216733",
-    "location": "The Lighthouse Huntington Beach, 21022 Pacific Coast Highway, Huntington Beach, CA",
-    "source": "Eventbrite",
-    "startDate": "2026-12-31",
-    "detail_time": "",
-    "startDateIso": "2026-12-31T00:00:00"
-  },
-  {
-    "title": "New Year's Eve Bash",
-    "url": "https://www.eventbrite.com/e/new-years-eve-bash-tickets-2004793246568",
-    "location": "Miners Foundry Cultural Center, 325 Spring Street, Nevada City, CA",
-    "source": "Eventbrite",
-    "startDate": "2026-12-31",
-    "detail_time": "",
-    "startDateIso": "2026-12-31T00:00:00"
-  },
-  {
-    "title": "New Year's Eve with Gotcha Covered | Black Oak Casino Resort",
-    "url": "https://www.eventbrite.com/e/new-years-eve-with-gotcha-covered-black-oak-casino-resort-tickets-2004911482214",
-    "location": "Black Oak Casino Resort, 19400 Tuolumne Road North, Tuolumne, CA",
-    "source": "Eventbrite",
-    "startDate": "2026-12-31",
-    "detail_time": "",
-    "startDateIso": "2026-12-31T00:00:00"
+    "startDateIso": "2026-12-29T16:13:36.655050"
   },
   {
     "title": "NYE Party on New York Time",
@@ -67,7 +13,7 @@
     "location": "Humboldt Grange",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "7-9:30 p.m.",
-    "startDateIso": "2026-12-31T18:34:25.552616"
+    "startDateIso": "2026-12-31T16:13:36.655050"
   },
   {
     "title": "New Year’s Eve Karaoke Party",
@@ -75,7 +21,15 @@
     "location": "Richards’ Goat Tavern",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "8 p.m.",
-    "startDateIso": "2026-12-31T18:34:25.552616"
+    "startDateIso": "2026-12-31T16:13:36.655050"
+  },
+  {
+    "title": "P-Funk Allstars’ Funky Ass New Year",
+    "url": "https://lostcoastoutpost.com/lowdown/events/funky-ass-new-year-w-p-funk-allstars/",
+    "location": "Eureka Theater",
+    "source": "Lost Coast Outpost Lowdown",
+    "detail_time": "8 p.m.",
+    "startDateIso": "2026-12-31T16:13:36.655050"
   },
   {
     "title": "Arcane Artists: Fallout - Apocalyptic Prom",
@@ -83,7 +37,7 @@
     "location": "RampArt Skatepark",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "8:45 p.m.-3 a.m.",
-    "startDateIso": "2026-12-31T18:34:25.552616"
+    "startDateIso": "2026-12-31T16:13:36.655050"
   },
   {
     "title": "New Year’s Eve Party: All That Glitters is Gold",
@@ -91,7 +45,7 @@
     "location": "The Historic Eagle House",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "9 p.m.-3 a.m.",
-    "startDateIso": "2026-12-31T18:34:25.552616"
+    "startDateIso": "2026-12-31T16:13:36.655050"
   },
   {
     "title": "The Undercovers NYE!",
@@ -99,7 +53,7 @@
     "location": "Blue Lake Casino Hotel",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "9 p.m.",
-    "startDateIso": "2026-12-31T18:34:25.552616"
+    "startDateIso": "2026-12-31T16:13:36.655050"
   },
   {
     "title": "Bella Rayne & Friends",
@@ -107,7 +61,7 @@
     "location": "Humboldt Brews",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "9 p.m.",
-    "startDateIso": "2026-12-31T18:34:25.552616"
+    "startDateIso": "2026-12-31T16:13:36.655050"
   },
   {
     "title": "Eureka Friday Night Market",
@@ -116,33 +70,6 @@
     "source": "Recurring local listing",
     "detail_time": "5:30-8:30 p.m.",
     "startDateIso": "2027-01-01T00:00:00+00:00"
-  },
-  {
-    "title": "Cultural Center Tours!",
-    "url": "https://www.eventbrite.com/e/cultural-center-tours-tickets-1999724399510",
-    "location": "Da Gou Rou Louwi’ Cultural Center, 417 2nd Street, Eureka, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-01-02",
-    "detail_time": "",
-    "startDateIso": "2027-01-02T00:00:00"
-  },
-  {
-    "title": "The Merkins 2027 Annual Holiday Extravaganza",
-    "url": "https://www.eventbrite.com/e/the-merkins-2027-annual-holiday-extravaganza-tickets-2005093182685",
-    "location": "Shannon Community Center, 11600 Shannon Ave, Dublin, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-01-02",
-    "detail_time": "",
-    "startDateIso": "2027-01-02T00:00:00"
-  },
-  {
-    "title": "Alasdair Fraser's New Year Community Workshop & Ceilidh 2027",
-    "url": "https://www.eventbrite.com/e/alasdair-frasers-new-year-community-workshop-ceilidh-2027-registration-2003639329170",
-    "location": "Nevada City Odd Fellows Hall, 212 Spring Street, Nevada City, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-01-02",
-    "detail_time": "",
-    "startDateIso": "2027-01-02T00:00:00"
   },
   {
     "title": "Arts! Alive",
@@ -158,7 +85,7 @@
     "location": "Eureka",
     "source": "Lost Coast Outpost Lowdown",
     "detail_time": "6-9 p.m.",
-    "startDateIso": "2027-01-02T18:34:25.552616"
+    "startDateIso": "2027-01-02T16:13:36.655050"
   },
   {
     "title": "Arcata Farmers' Market",
@@ -167,149 +94,5 @@
     "source": "Recurring local listing",
     "detail_time": "Saturday mornings",
     "startDateIso": "2027-01-03T00:00:00+00:00"
-  },
-  {
-    "title": "BEEP BOOP BADDIES - A Drag and Burlesque show",
-    "url": "https://www.eventbrite.com/e/beep-boop-baddies-a-drag-and-burlesque-show-tickets-2005125092127",
-    "location": "415 5th St, 415 5th Street, Eureka, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-01-08",
-    "detail_time": "",
-    "startDateIso": "2027-01-08T00:00:00"
-  },
-  {
-    "title": "Constellations by Nick Payne",
-    "url": "https://www.eventbrite.com/e/constellations-by-nick-payne-tickets-2005516440661",
-    "location": "EXIT Theatre, 890 G Street, Arcata, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-01-15",
-    "detail_time": "",
-    "startDateIso": "2027-01-15T00:00:00"
-  },
-  {
-    "title": "Southern Humboldt Community Sacred Fire",
-    "url": "https://www.eventbrite.com/e/southern-humboldt-community-sacred-fire-tickets-2004548499523",
-    "location": "942 Redway Dr, 942 Redway Drive, Redway, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-01-16",
-    "detail_time": "",
-    "startDateIso": "2027-01-16T00:00:00"
-  },
-  {
-    "title": "POISE (punk from Spokane WA)",
-    "url": "https://www.eventbrite.com/e/poise-punk-from-spokane-wa-tickets-2006913438118",
-    "location": "Savage Henry, 415 Fifth Street, Eureka, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-01-21",
-    "detail_time": "",
-    "startDateIso": "2027-01-21T00:00:00"
-  },
-  {
-    "title": "Dolphin Paint Night at Lost Coast Brewery",
-    "url": "https://www.eventbrite.com/e/dolphin-paint-night-at-lost-coast-brewery-tickets-2007033288594",
-    "location": "Lost Coast Brewery & Cafe, 617 4th Street, Eureka, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-01-21",
-    "detail_time": "",
-    "startDateIso": "2027-01-21T00:00:00"
-  },
-  {
-    "title": "Seattles Adam Tiller Headlines the Club!",
-    "url": "https://www.eventbrite.com/e/seattles-adam-tiller-headlines-the-club-tickets-2005998087279",
-    "location": "Savage Henry Comedy Club, 415 5th st, Eureka, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-01-22",
-    "detail_time": "",
-    "startDateIso": "2027-01-22T00:00:00"
-  },
-  {
-    "title": "Cozy Winter Paint & Sip",
-    "url": "https://www.eventbrite.com/e/cozy-winter-paint-sip-tickets-2006109599816",
-    "location": "Septentrio Barrel Room, 935 I Street, Arcata, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-01-25",
-    "detail_time": "",
-    "startDateIso": "2027-01-25T00:00:00"
-  },
-  {
-    "title": "An evening with Steve Poltz",
-    "url": "https://www.eventbrite.com/e/an-evening-with-steve-poltz-tickets-1996159394484",
-    "location": "Trinidad Town Hall, 409 Trinity Street, Trinidad, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-02-03",
-    "detail_time": "",
-    "startDateIso": "2027-02-03T00:00:00"
-  },
-  {
-    "title": "Dirty Cello at the Historic Eagle House in Eureka",
-    "url": "https://www.eventbrite.com/e/dirty-cello-at-the-historic-eagle-house-in-eureka-tickets-1990984412975",
-    "location": "Historic Eagle House, 139 2nd Street, Eureka, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-02-05",
-    "detail_time": "",
-    "startDateIso": "2027-02-05T00:00:00"
-  },
-  {
-    "title": "The English Beat Night 2",
-    "url": "https://www.eventbrite.com/e/the-english-beat-night-2-tickets-2003668136333",
-    "location": "Big Room, Sierra Nevada Brewing Co., Chico, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-02-12",
-    "detail_time": "",
-    "startDateIso": "2027-02-12T00:00:00"
-  },
-  {
-    "title": "Common Ground: A Public Lands Film Festival Fundraiser",
-    "url": "https://www.eventbrite.com/e/common-ground-a-public-lands-film-festival-fundraiser-tickets-2006135734987",
-    "location": "The Eureka Theater, 612 F Street, Eureka, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-02-20",
-    "detail_time": "",
-    "startDateIso": "2027-02-20T00:00:00"
-  },
-  {
-    "title": "Our 88th Birthday Bash: MarchFourth, High Step Society & Step Fourth",
-    "url": "https://www.eventbrite.com/e/our-88th-birthday-bash-marchfourth-high-step-society-step-fourth-tickets-2007323476554",
-    "location": "Eureka Theater, 612 F st, Eureka, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-02-27",
-    "detail_time": "",
-    "startDateIso": "2027-02-27T00:00:00"
-  },
-  {
-    "title": "LOGGER LADIES WHO LUNCH OR 7 KARENS HAVE A HIGHBALL",
-    "url": "https://www.eventbrite.com/e/logger-ladies-who-lunch-or-7-karens-have-a-highball-tickets-2006228724120",
-    "location": "Logger Bar, 510 Railroad Avenue, Blue Lake, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-03-30",
-    "detail_time": "",
-    "startDateIso": "2027-03-30T00:00:00"
-  },
-  {
-    "title": "Famous Comedian Corey O’Brien Headlines the Club!",
-    "url": "https://www.eventbrite.com/e/famous-comedian-corey-obrien-headlines-the-club-tickets-2005998116366",
-    "location": "Savage Henry Comedy Club, 415 5th st, Eureka, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-04-09",
-    "detail_time": "",
-    "startDateIso": "2027-04-09T00:00:00"
-  },
-  {
-    "title": "2027 Cannabis and Community Stewardship Symposium",
-    "url": "https://www.eventbrite.com/e/2027-cannabis-and-community-stewardship-symposium-tickets-2008063127871",
-    "location": "California State Polytechnic University, Humboldt, 1 Harpst Street, Arcata, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-04-09",
-    "detail_time": "",
-    "startDateIso": "2027-04-09T00:00:00"
-  },
-  {
-    "title": "11th Annual Stanford Drug Discovery Symposium (SDDS)",
-    "url": "https://www.eventbrite.com/e/11th-annual-stanford-drug-discovery-symposium-sdds-tickets-1989607757361",
-    "location": "Frances C. Arrillaga Alumni Center, 326 Galvez Street, Stanford, CA",
-    "source": "Eventbrite",
-    "startDate": "2027-04-26",
-    "detail_time": "",
-    "startDateIso": "2027-04-26T00:00:00"
   }
 ]
